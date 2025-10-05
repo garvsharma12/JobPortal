@@ -23,6 +23,8 @@
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
+    "dev:css": "tailwindcss -i ./src/tailwind.css -o ./src/index.tailwind.css --watch",
+    "build:css": "tailwindcss -i ./src/tailwind.css -o ./src/index.tailwind.css --minify",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
@@ -43,5 +45,11 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.14",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.14"
   }
 }
